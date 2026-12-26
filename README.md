@@ -9,6 +9,7 @@ Gosto de transformar dados em decisões: identificar gargalos em uma operação,
 - **Python** — Pandas, NumPy, Matplotlib e Seaborn para limpeza, análise exploratória e visualização de dados
 - **SQL (MySQL)** — consultas com JOINs, agregações, views e funções armazenadas
 - **PySpark** — preparação de dados e modelagem com MLlib (regressão linear, PCA, normalização)
+- **Power BI e Excel** — modelagem, dashboards e análises em planilhas
 - **Looker Studio** — dashboards a partir de dados tratados
 - **Jupyter Notebook / Google Colab** e **Git/GitHub** no fluxo de trabalho
 
