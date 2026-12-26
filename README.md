@@ -33,4 +33,7 @@ Estou expandindo o portfólio com projetos de dashboard/BI e análises voltadas 
 
 ## 📫 Contato
 
-Aberta a oportunidades júnior de Analista de Dados e a conversar sobre dados — me encontre pelo GitHub ou pelo e-mail cadastrado no perfil.
+Aberta a oportunidades júnior de Analista de Dados e a conversar sobre dados.
+
+- 💼 LinkedIn: [linkedin.com/in/joice-seibert-732a29335](https://www.linkedin.com/in/joice-seibert-732a29335)
+- 📍 José Bonifácio, São Paulo, Brasil
